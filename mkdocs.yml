@@ -2,8 +2,8 @@ site_name: C++ phỏng vấn — ôn nhanh
 site_description: >-
   Khóa ôn C++ ngắn hạn để đi phỏng vấn — giải thích để học sinh lớp 5 cũng hiểu,
   mỗi bài có trắc nghiệm tương tác.
-site_url: https://hungnguyen010518.github.io/cpp-interview-short-term/
-repo_url: https://github.com/hungnguyen010518/cpp-interview-short-term
+site_url: https://hung18052001.github.io/cpp-interview-short-term/
+repo_url: https://github.com/hung18052001/cpp-interview-short-term
 repo_name: cpp-interview-short-term
 edit_uri: edit/main/docs/
 exclude_docs: |

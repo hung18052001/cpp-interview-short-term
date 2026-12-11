@@ -2,7 +2,7 @@
 
 Khóa ôn C++ ngắn hạn để đi phỏng vấn, mỗi bài có trắc nghiệm tương tác.
 
-Web: https://hungnguyen010518.github.io/cpp-interview-short-term/
+Web: https://hung18052001.github.io/cpp-interview-short-term/
 
 ## Chạy ở máy
 
